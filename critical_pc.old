@@ -1,0 +1,33 @@
+\* Example 2.24, Principles of Model Checking, now in PlusCal
+
+---- MODULE critical_pc ----
+
+EXTENDS Naturals, Sequences, TLC
+
+CONSTANT Processes
+
+(* --algorithm MutexSemaphore {
+
+    variable y=1
+
+    fair process (p \in Processes) { 
+        noncrit:    while (TRUE) {
+                        skip;       \* do something outside the critical section
+        waiting:        await y>0;
+                        y := y-1;
+        critical:       y := y+1;
+                        skip;       \* do something inside the critical section
+                    }
+    }
+} *)
+
+
+\* Some invariants:
+
+MutualExclusion == \A i, j \in Processes : i=j \/ pc[i] /= "critical" \/ pc[j] /= "critical"
+
+Semaphore == 0 <= y /\ y <= 1
+
+Progress == \A i \in Processes : pc[i] = "waiting" ~> pc[i] = "critical"
+
+====

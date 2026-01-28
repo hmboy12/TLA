@@ -1,0 +1,203 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.20 of Day Month 20?? (rev: f0fd12a)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 28 and seed -3965777856378388862 with 1 worker on 12 cores with 3641MB heap and 64MB offheap memory [pid: 21832] (Mac OS X 14.3 x86_64, Oracle Corporation 21.0.2 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /Users/frederikhvidbjergmikkelsen/Desktop/FirstTLA/critical_pc.tla
+Parsing file /private/var/folders/n1/mmpkmn5j6hl0tsfjhn7rqz_w0000gn/T/tlc-16514196851665643103/Naturals.tla (jar:file:/Users/frederikhvidbjergmikkelsen/.vscode/extensions/tlaplus.vscode-ide-2026.1.222250/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /private/var/folders/n1/mmpkmn5j6hl0tsfjhn7rqz_w0000gn/T/tlc-16514196851665643103/Sequences.tla (jar:file:/Users/frederikhvidbjergmikkelsen/.vscode/extensions/tlaplus.vscode-ide-2026.1.222250/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /private/var/folders/n1/mmpkmn5j6hl0tsfjhn7rqz_w0000gn/T/tlc-16514196851665643103/TLC.tla (jar:file:/Users/frederikhvidbjergmikkelsen/.vscode/extensions/tlaplus.vscode-ide-2026.1.222250/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /private/var/folders/n1/mmpkmn5j6hl0tsfjhn7rqz_w0000gn/T/tlc-16514196851665643103/FiniteSets.tla (jar:file:/Users/frederikhvidbjergmikkelsen/.vscode/extensions/tlaplus.vscode-ide-2026.1.222250/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module critical_pc
+Linting of module critical_pc
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-01-28 13:48:26)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2212:0 @!@!@
+Implied-temporal checking--satisfiability problem has 2 branches.
+@!@!@ENDMSG 2212 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-01-28 13:48:32.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(4) at 2026-01-28 13:48:32: 15 states generated, 8 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2192:0 @!@!@
+Checking 2 branches of temporal properties for the complete state space with 16 total distinct states at (2026-01-28 13:48:32)
+@!@!@ENDMSG 2192 @!@!@
+@!@!@STARTMSG 2116:1 @!@!@
+Temporal properties were violated.
+
+@!@!@ENDMSG 2116 @!@!@
+@!@!@STARTMSG 2264:1 @!@!@
+The following behavior constitutes a counter-example:
+
+@!@!@ENDMSG 2264 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+1: <Initial predicate>
+/\ y = 1
+/\ pc = <<"noncrit", "noncrit">>
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+2: <noncrit(1) line 34, col 18 to line 37, col 26 of module critical_pc>
+/\ y = 1
+/\ pc = <<"waiting", "noncrit">>
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+3: <noncrit(2) line 34, col 18 to line 37, col 26 of module critical_pc>
+/\ y = 1
+/\ pc = <<"waiting", "waiting">>
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+4: <waiting(2) line 39, col 18 to line 42, col 58 of module critical_pc>
+/\ y = 0
+/\ pc = <<"waiting", "critical">>
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+5: <critical(2) line 44, col 19 to line 47, col 58 of module critical_pc>
+/\ y = 1
+/\ pc = <<"waiting", "noncrit">>
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2122:4 @!@!@
+3: Back to state: <noncrit(2) line 34, col 18 to line 37, col 26 of module critical_pc>
+
+@!@!@ENDMSG 2122 @!@!@
+@!@!@STARTMSG 2267:0 @!@!@
+Finished checking temporal properties in 00s at 2026-01-28 13:48:32
+@!@!@ENDMSG 2267 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2026-01-28 13:48:32 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<y line 24, col 15 to line 24, col 15 of module critical_pc>: 2
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<pc line 24, col 11 to line 24, col 12 of module critical_pc>: 7
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 30, col 1 to line 30, col 4 of module critical_pc>: 2:2
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 32, col 12 to line 32, col 48 of module critical_pc: 2
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 32, col 17 to line 32, col 48 of module critical_pc: 2:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 32, col 27 to line 32, col 33 of module critical_pc: 2
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<noncrit line 34, col 1 to line 34, col 13 of module critical_pc>: 4:11
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 34, col 21 to line 34, col 40 of module critical_pc: 40
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 34, col 21 to line 34, col 28 of module critical_pc: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 35, col 21 to line 35, col 24 of module critical_pc: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 36, col 21 to line 36, col 57 of module critical_pc: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 37, col 21 to line 37, col 26 of module critical_pc: 11
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<waiting line 39, col 1 to line 39, col 13 of module critical_pc>: 3:10
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 39, col 21 to line 39, col 40 of module critical_pc: 36
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 39, col 21 to line 39, col 28 of module critical_pc: 26
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 40, col 21 to line 40, col 23 of module critical_pc: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 40, col 21 to line 40, col 21 of module critical_pc: 13
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 41, col 21 to line 41, col 28 of module critical_pc: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 42, col 21 to line 42, col 58 of module critical_pc: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<critical line 44, col 1 to line 44, col 14 of module critical_pc>: 0:5
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 44, col 22 to line 44, col 42 of module critical_pc: 30
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 44, col 22 to line 44, col 29 of module critical_pc: 25
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 45, col 22 to line 45, col 29 of module critical_pc: 5
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 46, col 22 to line 46, col 25 of module critical_pc: 5
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 47, col 22 to line 47, col 58 of module critical_pc: 5
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<MutualExclusion line 61, col 1 to line 61, col 15 of module critical_pc>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 61, col 20 to line 61, col 92 of module critical_pc: 8
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 61, col 44 to line 61, col 92 of module critical_pc: 32
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 61, col 44 to line 61, col 69 of module critical_pc: 32
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 61, col 44 to line 61, col 46 of module critical_pc: 32
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 61, col 51 to line 61, col 69 of module critical_pc: 16
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 61, col 74 to line 61, col 92 of module critical_pc: 4
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 61, col 32 to line 61, col 40 of module critical_pc: 8
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(4) at 2026-01-28 13:48:32: 15 states generated (160 s/min), 8 distinct states found (85 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+15 states generated, 8 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 4.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 5607ms at (2026-01-28 13:48:32)
+@!@!@ENDMSG 2186 @!@!@
